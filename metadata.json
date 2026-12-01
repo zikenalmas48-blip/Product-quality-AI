@@ -1,0 +1,31 @@
+{
+  "dataset": "UCI Wine Quality red",
+  "source": "https://archive.ics.uci.edu/dataset/186/wine+quality",
+  "raw_rows": 1599,
+  "clean_rows": 1359,
+  "features": [
+    "fixed_acidity",
+    "volatile_acidity",
+    "citric_acid",
+    "residual_sugar",
+    "chlorides",
+    "free_sulfur_dioxide",
+    "total_sulfur_dioxide",
+    "density",
+    "ph",
+    "sulphates",
+    "alcohol"
+  ],
+  "target": "high_quality = int(quality >= 7)",
+  "winner": "Decision Tree",
+  "test_metrics": {
+    "Accuracy": 0.8492647058823529,
+    "Precision": 0.4473684210526316,
+    "Recall": 0.4594594594594595,
+    "F1": 0.4533333333333333,
+    "ROC_AUC": 0.7041403105232893
+  },
+  "seed": 42,
+  "python": "3.12.14 (main, Aug 25 2026, 14:01:42) [MSC v.1944 64 bit (AMD64)]",
+  "sklearn": "1.7.2"
+}
